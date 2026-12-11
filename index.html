@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TDT4110 eksamensøving</title>
+<meta name="description" content="Eksamensøving i TDT4110 Informasjonsteknologi grunnkurs (ITGK) ved NTNU: tidligere eksamensoppgaver, kodearena med Python i nettleseren, flervalg og teori.">
+<script>
+  try { const t = localStorage.getItem("itgk.theme"); if (t) document.documentElement.dataset.theme = t;
+        else if (matchMedia("(prefers-color-scheme: dark)").matches) document.documentElement.dataset.theme = "dark"; } catch (e) {}
+</script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="iconbtn menubtn" id="menubtn" aria-label="Meny">☰</button>
+  <a class="brand" href="#/"><span class="mark">ITGK</span><span>TDT4110</span><span class="sub">eksamensøving</span></a>
+  <nav class="nav" id="nav">
+    <a href="#/" data-r="">Oversikt</a>
+    <a href="#/arena" data-r="arena">Øvingsarena</a>
+    <a href="#/kodearena" data-r="kodearena">Kodearena</a>
+    <a href="#/flervalg" data-r="flervalg">Flervalg</a>
+    <a href="#/teori" data-r="teori">Teori</a>
+    <a href="#/eksamen" data-r="eksamen">Eksamen</a>
+    <a href="#/jukselapp" data-r="jukselapp">Jukselapp</a>
+  </nav>
+  <div class="right">
+    <span class="pystatus" id="pystatus" title="Python kjører i nettleseren din via Pyodide"><span class="dot"></span><span class="txt">Python</span></span>
+    <button class="iconbtn" id="themebtn" aria-label="Bytt tema" title="Lyst/mørkt tema">◐</button>
+  </div>
+</header>
+<main id="app"></main>
+<footer>Laget for egenøving i TDT4110 ved NTNU. Oppgavene er hentet fra tidligere eksamener. Python kjøres lokalt i nettleseren din med <a href="https://pyodide.org" target="_blank" rel="noopener">Pyodide</a>, og framgangen lagres bare i denne nettleseren.</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/python/python.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/edit/matchbrackets.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/edit/closebrackets.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/comment/comment.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/addon/runmode/runmode.min.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
